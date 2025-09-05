@@ -1,0 +1,3 @@
+To set up Dropbox for your vault storage, start by installing the official Dropbox client for Linux from [https://www.dropbox.com/install-linux](https://www.dropbox.com/install-linux). Once the installation is complete and you've signed into your Dropbox account, navigate to your home directory where you'll find the newly created Dropbox folder (typically located at /home/username/Dropbox). Finally, move or create your vault folder within this Dropbox directory to enable automatic synchronization across your devices.
+
+Check : [rClone for Gdrive](obsidian-gdrive-sync.md) for manual push/pull based syncing.
